@@ -12,8 +12,7 @@ const TEST_DECIMALS = 6
 
 describe('ticketingPlatform', () => {
 
-  //TODO: test di fallimento
-  //TODO: test per biglietti ad accesso libero
+  
 
   const sender = Account();
   const ctx = new TestExecutionContext(sender.bytes);
@@ -92,7 +91,7 @@ describe('ticketingPlatform', () => {
   test('optInShouldFailIfPaymentAmountTooLow', async () => {
 
       const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000});
     const other = ctx.any.account();
     
@@ -118,7 +117,7 @@ describe('ticketingPlatform', () => {
   test('newListingSuccess', ()=> {
     
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 0]])});
   
 
@@ -180,7 +179,7 @@ describe('ticketingPlatform', () => {
   test('newListingInsufficientFundsFail', () => {
 
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 0]])});
     
     
@@ -224,7 +223,7 @@ describe('ticketingPlatform', () => {
 
   test('newListingExistingListingFail', () => {
      const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 0]])});
     
     
@@ -282,7 +281,7 @@ describe('ticketingPlatform', () => {
   test('newListingWrongPayReceiverFail', () => {
 
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 0]])});
     const other = ctx.any.account()
     
@@ -329,7 +328,7 @@ describe('ticketingPlatform', () => {
   test('newListingWrongAssetReceiverFail', () => {
 
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 0]])});
     const other = ctx.any.account()
     
@@ -375,7 +374,7 @@ describe('ticketingPlatform', () => {
   test('newListingIncorrectAmount', () => {
 
      const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 0]])});
     const other = ctx.any.account()
     
@@ -420,7 +419,7 @@ describe('ticketingPlatform', () => {
 
   test('changePriceSuccess', () => {
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({optedAssetBalances: new Map([[asset.id, 0]])});
     
     const price = new arc4.UintN64(1_234);
@@ -478,7 +477,7 @@ describe('ticketingPlatform', () => {
   test('changePriceNegativePriceFail', () => {
 
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
   const seller = ctx.any.account({optedAssetBalances: new Map([[asset.id, 0]])});
     
     const price = new arc4.UintN64(1_234);
@@ -507,7 +506,7 @@ describe('ticketingPlatform', () => {
     expect(() => contract.changePrice(
       asset,
       new arc4.UintN64(0)
-    )).toThrowError('Price cannot be negative');
+    )).toThrowError('Price must be positive');
 
     const value = contract.assignedTicketlistings(key).value
 
@@ -519,7 +518,7 @@ describe('ticketingPlatform', () => {
     test('changePriceWrongCallerFail', () => {
 
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({optedAssetBalances: new Map([[asset.id, 0]])});
     const other = ctx.any.account();
     
@@ -564,7 +563,7 @@ describe('ticketingPlatform', () => {
 
   test('buySuccess', () => {
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
     const buyer = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 0]])});
 
@@ -638,7 +637,7 @@ describe('ticketingPlatform', () => {
   test('buyWithChangeSuccess', () => {
     
      const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
     const buyer = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 0]])});
 
@@ -731,7 +730,7 @@ describe('ticketingPlatform', () => {
   test('buyInsufficientPaymentFail', () => {
 
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
     const buyer = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 0]])});
 
@@ -802,7 +801,7 @@ describe('ticketingPlatform', () => {
    test('buyWrongPaymentReceiverFail', () => {
 
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
     const buyer = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 0]])});
     const other = ctx.any.account();
@@ -872,7 +871,7 @@ describe('ticketingPlatform', () => {
 
   test('withdrawSuccess', async () => {
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
 
     const app = ctx.ledger.getApplicationForContract(contract);
@@ -925,21 +924,7 @@ describe('ticketingPlatform', () => {
   expect(contract.assignedTicketlistings(key).exists).toBe(false);
 
 
-  /*expect(ctx.txn.lastGroup.getItxnGroup(0).getAssetTransferInnerTxn(0).assetAmount).
-        toEqual(1); 
-    expect(ctx.txn.lastGroup.getItxnGroup(0).getAssetTransferInnerTxn(0).xferAsset).
-        toEqual(asset); //asset
-    expect(ctx.txn.lastGroup.getItxnGroup(0).getAssetTransferInnerTxn(0).assetReceiver).
-        toEqual(seller); //ridato al venditore
-    expect(ctx.txn.lastGroup.getItxnGroup(0).getAssetTransferInnerTxn(0).assetSender).
-        toEqual(app.address); //dal contratto
-
-    expect(ctx.txn.lastGroup.getItxnGroup().getPaymentInnerTxn(0).amount).
-        toEqual(listingMbr); //il listing mbr
-    expect(ctx.txn.lastGroup.getItxnGroup().getPaymentInnerTxn(0).receiver).
-        toEqual(seller); //ridato al venditore
-    expect(ctx.txn.lastGroup.getItxnGroup().getPaymentInnerTxn(0).sender).
-        toEqual(app.address); //dal contratto*/
+  
 
     
 
@@ -948,7 +933,7 @@ describe('ticketingPlatform', () => {
   test('withdrawFailNoListingFail', () => {
 
         const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
 
     const app = ctx.ledger.getApplicationForContract(contract);
@@ -981,7 +966,7 @@ describe('ticketingPlatform', () => {
   test('withdrawWrongCallerFail', () => {
 
         const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
     const other = ctx.any.account();
 
@@ -1038,7 +1023,7 @@ describe('ticketingPlatform', () => {
   
 test('mintNFTSuccess', () => {
   const contract = ctx.contract.create(TicketingPlatform);
-  const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+  const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
   const asset1 = ctx.any.asset();
   const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
   const buyer = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset1.id, 1]])});
@@ -1058,7 +1043,7 @@ test('mintNFTSuccess', () => {
 test('withdrawAssetSuccess', async () => {
 
    const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const asset1 = ctx.any.asset();
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
     const buyer = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset1.id, 1]])});
@@ -1118,7 +1103,7 @@ test('withdrawAssetSuccess', async () => {
 test('withdrawShouldFailIfListingDoesNotExist', async () => {
 
   const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const asset1 = ctx.any.asset();
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
     const buyer = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset1.id, 1]])});
@@ -1156,7 +1141,7 @@ test('withdrawShouldFailIfListingDoesNotExist', async () => {
 test('withdrawShouldFailIfCallerIsNotOwner', async () => {
 
     const contract = ctx.contract.create(TicketingPlatform);
-    const asset = ctx.any.asset({decimals: TEST_DECIMALS});
+    const asset = ctx.any.asset({total: 1, decimals: TEST_DECIMALS});
     const asset1 = ctx.any.asset();
     const seller = ctx.any.account({balance: 2_000_000, optedAssetBalances: new Map([[asset.id, 1]])});
     const buyer = ctx.any.account({balance: 2_000_000, optedAssetBalances:   new Map([[asset1.id, 1]])});

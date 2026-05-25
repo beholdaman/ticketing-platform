@@ -119,7 +119,6 @@ describe('TicketingPlatform contract', () => {
     const appBalanceAfterOptIn = (await algorand.account.getInformation(client.appClient.appAddress)).balance
 
     
-    
   })
 
    test('optInShouldFailWithLowMbr', async() => {

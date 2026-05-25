@@ -100,6 +100,8 @@ export class TicketingPlatform extends arc4.Contract {
     //non devono esistere altri listing per questo asset
     assert(!this.assignedTicketlistings(key).exists, 'Listing for asset already exists');
 
+    assert(xfer.xferAsset.total=== 1, 'Asset must be unique');
+
     assert(Global.currentApplicationId.address===mbrPay.receiver, 'Receiver for payment is not the application');
 
     //mbr sufficiente
