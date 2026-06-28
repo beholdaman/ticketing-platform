@@ -1,0 +1,26 @@
+{
+  "name": "Dummy Algorand NFT #001",
+  "description": "A test non-fungible token created for the Algorand blockchain.",
+  "image": "ipfs://bafybeic66rzha3xuh5g4vpxoap6oee5w5c3sln5nmy2d4b5p3h4n3732uy",
+  "image_mimetype": "image/png",
+  "properties": {
+    "rarity": "Common",
+    "background": "Blue",
+    "energy_level": 85,
+    "is_active": true
+  },
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Power",
+      "value": "Cosmic"
+    }
+  ],
+  "localization": {
+    "uri": "ipfs://Qm...",
+    "default": "en"
+  }
+}

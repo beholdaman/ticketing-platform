@@ -1,8 +1,9 @@
 import { AlgorandClient } from '@algorandfoundation/algokit-utils'
 import { TicketingPlatformFactory } from '../artifacts/ticketing_platform/TicketingPlatformClient'
+import algosdk, { Address } from 'algosdk'
 
 // Below is a showcase of various deployment options you can use in TypeScript Client
-export async function deploy() {
+export async function deploy(): Promise<Address> {
   console.log('=== Deploying TicketingPlatform ===')
 
   const algorand = AlgorandClient.fromEnvironment()
@@ -22,12 +23,8 @@ export async function deploy() {
       receiver: appClient.appAddress,
     })
   }
-
-  const method = 'hello'  
-  const response = await appClient.send.hello({
-    args: { name: 'world' },
-  })
-  console.log(
-    `Called ${method} on ${appClient.appClient.appName} (${appClient.appClient.appId}) with name = world, received: ${response.return}`,
-  )
+ 
+  return appClient.appAddress;
+  console.log('Deployed TicketingPlatform with app id', appClient.appId);
+  console.log('Deployer mnemonic:', algosdk.secretKeyToMnemonic(deployer.account.sk));
 }

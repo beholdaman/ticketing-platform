@@ -1,0 +1,4313 @@
+{
+  "version": 3,
+  "sources": [
+    "../../ticketing_platform/contract.algo.ts"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;AAoBA;;AAAA;;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;AAKE;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AALF;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAmBwD;;AAA1B;;AAAA;AAF3B;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AASA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAKS;;AAAA;;AAAA;;AAAA;;AAAD;AAAP;AAGO;AAAA;;AAAkB;;AAAlB;AAAP;AAGO;;AAAgB;;AAAhB;AAAP;AAIA;AAEiB;;AACF;;;;;;;AAHf;;;AAIO;;;AAJP;AAfD;AAAA;AAyBA;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAI0B;;AAAA;;AAAhB;AAAA;AApDc;AAAA;AAAA;AAyDf;AAAA;AAAA;;AAAD;AAAP;AAGO;;AAAA;;AAxDL;;AAwDK;AAAP;AAIO;;AAAA;;AAAA;AAAsC;;AAAA;;AAAtC;AAAP;AAGO;AAAA;;AAAA;AAAwB;AAAxB;AAAP;AAGO;;AAAA;;AAAmB;AAAnB;AAAP;AAGO;;AAAA;AAAP;AAQ0B;;AADe;;AAAA;AAAzC;AAhCD;AAAA;AA0CA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAIQ;AAAA;AAAP;AA9FuB;AAAA;;AAAA;AAsGhB;AAAA;AAAA;;AAA0C;AAA1C;AAAP;AAKO;AAAA;AAAA;AAAA;;;AAA+B;;AAA/B;AAAP;AAI0B;;AADe;;AAAA;AAAzC;AApBD;AAAA;AAmCA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AA7HwB;AAAA;;AAAA;AAqIhB;AAAA;AAAA;;AAAP;AAIc;AAAA;AAAA;AAAA;AAAA;;;AAIP;;AAAA;;AAAiB;;AAHV;;AAGU;AAAjB;AAAP;AAEO;;AAAA;;AAAA;;AAAA;AAAP;AAIA;AAEe;;AACE;;AACF;;;;;;;;;;;AAJf;;;AAKO;;;AALP;AAYA;AAAA;;AAGC;AAGgB;;;;;;;;AADF;;;;;;AAFd;;;AAKK;;;AALL;AAcA;AACS;;AAEA;;AA/KR;;AA+KQ;;;;;;;AAHT;;;AAIM;;;AAJN;AAnDF;AAAA;AAsEA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAnMwB;AAAA;;AAAA;AA2MhB;AAAA;AAAA;;AAAP;AAEc;AAAA;AAAA;AAAA;;;AAGP;;AAAA;;AAAA;AAAP;AAGA;AAAA;;AAGA;AACU;;AAnNR;;AAqN+B;;AAAvB;;;;;;;;;AAHV;;;AAIM;;;AAJN;AASA;AAGiB;;;;;;AADF;;;;;AAFf;;;AAKM;;;AALN;AA5BD;AAAA;AAwCD;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AACS;;AAAA;AAAA;;AAAA;;AADT;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAMA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAjPyB;AAAA;AAAA;AAqPhB;AAAA;AAAA;;AAAP;AACO;AAAA;AAAA;;;AALT;AAAA;AAAA;AAAA;AAAA;AAAA;AAQA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAzPyB;AAAA;AAAA;AA6PhB;AAAA;AAAA;;AAAP;AACO;AAAA;AAAA;;;AALT;AAAA;AAAA;AAAA;AAAA;AAAA;AAQA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAjQyB;AAAA;AAAA;AAqQhB;AAAA;;AAJT;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAOA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAxQyB;AAAA;AAAA;AA4QhB;AAAA;AAJT;AAAA;AAAA;AAAA;AAAA;AAAA",
+  "op_pc_offset": 0,
+  "pc_events": {
+    "1": {
+      "subroutine": "@algorandfoundation/algorand-typescript/arc4/index.d.ts::Contract.approvalProgram",
+      "params": {},
+      "block": "main",
+      "stack_in": [],
+      "op": "intcblock 1 8 0 4 21700"
+    },
+    "10": {
+      "op": "bytecblock \"listings\" 0x151f7c75 0x00"
+    },
+    "28": {
+      "op": "txn NumAppArgs",
+      "defined_out": [
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "tmp%0#1"
+      ]
+    },
+    "30": {
+      "op": "bz main___algots__.defaultCreate@19",
+      "stack_out": []
+    },
+    "33": {
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "35": {
+      "op": "!",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "36": {
+      "error": "OnCompletion must be NoOp",
+      "op": "assert // OnCompletion must be NoOp",
+      "stack_out": []
+    },
+    "37": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "39": {
+      "op": "assert",
+      "stack_out": []
+    },
+    "40": {
+      "op": "pushbytess 0x80ab2b8a 0x7c5b0289 0x5c012989 0x17460294 0xbc97cd9d 0x9b55f84e 0x8ce474df 0x86f06250 0x475c6474 0x7ea72a77 0xc321b4b2 0xab66d120 // method \"listingBoxMbr()uint64\", method \"balance()uint64\", method \"optInToAsset(uint64,pay)void\", method \"newListing(axfer,uint64,pay)void\", method \"changePrice(uint64,uint64)void\", method \"buy(uint64,pay)void\", method \"withdrawAsset(uint64)void\", method \"isOptedInTo(uint64)bool\", method \"price(uint64)uint64\", method \"owner(uint64)address\", method \"boxExists(uint64)bool\", method \"listing(uint64)(address,uint64)\"",
+      "defined_out": [
+        "Method(balance()uint64)",
+        "Method(boxExists(uint64)bool)",
+        "Method(buy(uint64,pay)void)",
+        "Method(changePrice(uint64,uint64)void)",
+        "Method(isOptedInTo(uint64)bool)",
+        "Method(listing(uint64)(address,uint64))",
+        "Method(listingBoxMbr()uint64)",
+        "Method(newListing(axfer,uint64,pay)void)",
+        "Method(optInToAsset(uint64,pay)void)",
+        "Method(owner(uint64)address)",
+        "Method(price(uint64)uint64)",
+        "Method(withdrawAsset(uint64)void)"
+      ],
+      "stack_out": [
+        "Method(listingBoxMbr()uint64)",
+        "Method(balance()uint64)",
+        "Method(optInToAsset(uint64,pay)void)",
+        "Method(newListing(axfer,uint64,pay)void)",
+        "Method(changePrice(uint64,uint64)void)",
+        "Method(buy(uint64,pay)void)",
+        "Method(withdrawAsset(uint64)void)",
+        "Method(isOptedInTo(uint64)bool)",
+        "Method(price(uint64)uint64)",
+        "Method(owner(uint64)address)",
+        "Method(boxExists(uint64)bool)",
+        "Method(listing(uint64)(address,uint64))"
+      ]
+    },
+    "102": {
+      "op": "txna ApplicationArgs 0",
+      "defined_out": [
+        "Method(balance()uint64)",
+        "Method(boxExists(uint64)bool)",
+        "Method(buy(uint64,pay)void)",
+        "Method(changePrice(uint64,uint64)void)",
+        "Method(isOptedInTo(uint64)bool)",
+        "Method(listing(uint64)(address,uint64))",
+        "Method(listingBoxMbr()uint64)",
+        "Method(newListing(axfer,uint64,pay)void)",
+        "Method(optInToAsset(uint64,pay)void)",
+        "Method(owner(uint64)address)",
+        "Method(price(uint64)uint64)",
+        "Method(withdrawAsset(uint64)void)",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "Method(listingBoxMbr()uint64)",
+        "Method(balance()uint64)",
+        "Method(optInToAsset(uint64,pay)void)",
+        "Method(newListing(axfer,uint64,pay)void)",
+        "Method(changePrice(uint64,uint64)void)",
+        "Method(buy(uint64,pay)void)",
+        "Method(withdrawAsset(uint64)void)",
+        "Method(isOptedInTo(uint64)bool)",
+        "Method(price(uint64)uint64)",
+        "Method(owner(uint64)address)",
+        "Method(boxExists(uint64)bool)",
+        "Method(listing(uint64)(address,uint64))",
+        "tmp%6#0"
+      ]
+    },
+    "105": {
+      "op": "match main_listingBoxMbr_route@4 balance optInToAsset newListing changePrice buy withdrawAsset isOptedInTo price owner boxExists listing",
+      "stack_out": []
+    },
+    "131": {
+      "op": "err"
+    },
+    "132": {
+      "block": "main_listingBoxMbr_route@4",
+      "stack_in": [],
+      "op": "pushbytes 0x151f7c7500000000000054c4",
+      "defined_out": [
+        "0x151f7c7500000000000054c4"
+      ],
+      "stack_out": [
+        "0x151f7c7500000000000054c4"
+      ]
+    },
+    "146": {
+      "op": "log",
+      "stack_out": []
+    },
+    "147": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "148": {
+      "op": "return",
+      "stack_out": []
+    },
+    "149": {
+      "block": "main___algots__.defaultCreate@19",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "tmp%7#0"
+      ]
+    },
+    "151": {
+      "op": "!",
+      "defined_out": [
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "tmp%8#0"
+      ]
+    },
+    "152": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%8#0",
+        "tmp%9#0"
+      ]
+    },
+    "154": {
+      "op": "!",
+      "defined_out": [
+        "tmp%10#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "tmp%8#0",
+        "tmp%10#0"
+      ]
+    },
+    "155": {
+      "op": "&&",
+      "defined_out": [
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "tmp%11#0"
+      ]
+    },
+    "156": {
+      "error": "OnCompletion must be NoOp && can only call when creating",
+      "op": "assert // OnCompletion must be NoOp && can only call when creating",
+      "stack_out": []
+    },
+    "157": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "158": {
+      "op": "return",
+      "stack_out": []
+    },
+    "159": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.balance[routing]",
+      "params": {},
+      "block": "balance",
+      "stack_in": [],
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "tmp%0#1"
+      ]
+    },
+    "161": {
+      "op": "acct_params_get AcctBalance",
+      "defined_out": [
+        "balance#0",
+        "exists#0"
+      ],
+      "stack_out": [
+        "balance#0",
+        "exists#0"
+      ]
+    },
+    "163": {
+      "op": "pop",
+      "stack_out": [
+        "balance#0"
+      ]
+    },
+    "164": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "165": {
+      "op": "bytec_1 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "166": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "167": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "168": {
+      "op": "log",
+      "stack_out": []
+    },
+    "169": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "170": {
+      "op": "return",
+      "stack_out": []
+    },
+    "171": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.optInToAsset[routing]",
+      "params": {},
+      "block": "optInToAsset",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "174": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "175": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0"
+      ]
+    },
+    "176": {
+      "op": "intc_1 // 8",
+      "defined_out": [
+        "8",
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "177": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "eq%0#0"
+      ]
+    },
+    "178": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "179": {
+      "op": "btoi",
+      "defined_out": [
+        "asset#0"
+      ],
+      "stack_out": [
+        "asset#0"
+      ]
+    },
+    "180": {
+      "op": "txn GroupIndex",
+      "defined_out": [
+        "asset#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "tmp%2#0"
+      ]
+    },
+    "182": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "asset#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "tmp%2#0",
+        "1"
+      ]
+    },
+    "183": {
+      "op": "-",
+      "defined_out": [
+        "asset#0",
+        "mbrPay#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0"
+      ]
+    },
+    "184": {
+      "op": "dup",
+      "defined_out": [
+        "asset#0",
+        "mbrPay#0",
+        "mbrPay#0 (copy)"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "mbrPay#0 (copy)"
+      ]
+    },
+    "185": {
+      "op": "gtxns TypeEnum",
+      "defined_out": [
+        "asset#0",
+        "gtxn_type%0#0",
+        "mbrPay#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "gtxn_type%0#0"
+      ]
+    },
+    "187": {
+      "op": "intc_0 // pay",
+      "defined_out": [
+        "asset#0",
+        "gtxn_type%0#0",
+        "mbrPay#0",
+        "pay"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "gtxn_type%0#0",
+        "pay"
+      ]
+    },
+    "188": {
+      "op": "==",
+      "defined_out": [
+        "asset#0",
+        "gtxn_type_matches%0#0",
+        "mbrPay#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "gtxn_type_matches%0#0"
+      ]
+    },
+    "189": {
+      "error": "transaction type is pay",
+      "op": "assert // transaction type is pay",
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0"
+      ]
+    },
+    "190": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%0#1"
+      ]
+    },
+    "192": {
+      "op": "dig 2",
+      "defined_out": [
+        "asset#0",
+        "asset#0 (copy)",
+        "mbrPay#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%0#1",
+        "asset#0 (copy)"
+      ]
+    },
+    "194": {
+      "op": "asset_holding_get AssetBalance",
+      "defined_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%1#1",
+        "tmp%2#1"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%1#1",
+        "tmp%2#1"
+      ]
+    },
+    "196": {
+      "op": "bury 1",
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%2#1"
+      ]
+    },
+    "198": {
+      "op": "!",
+      "defined_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%3#0"
+      ]
+    },
+    "199": {
+      "error": "contract already opted in to asset",
+      "op": "assert // contract already opted in to asset",
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0"
+      ]
+    },
+    "200": {
+      "op": "dup",
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "mbrPay#0 (copy)"
+      ]
+    },
+    "201": {
+      "op": "gtxns Receiver",
+      "defined_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%4#0"
+      ]
+    },
+    "203": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%4#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%4#0",
+        "tmp%5#0"
+      ]
+    },
+    "205": {
+      "op": "==",
+      "defined_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0",
+        "tmp%6#0"
+      ]
+    },
+    "206": {
+      "error": "receiver of the payment is not the contract",
+      "op": "assert // receiver of the payment is not the contract",
+      "stack_out": [
+        "asset#0",
+        "mbrPay#0"
+      ]
+    },
+    "207": {
+      "op": "gtxns Amount",
+      "defined_out": [
+        "asset#0",
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "tmp%7#0"
+      ]
+    },
+    "209": {
+      "op": "global AssetOptInMinBalance",
+      "defined_out": [
+        "asset#0",
+        "tmp%7#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "tmp%7#0",
+        "tmp%8#0"
+      ]
+    },
+    "211": {
+      "op": "==",
+      "defined_out": [
+        "asset#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "tmp%9#0"
+      ]
+    },
+    "212": {
+      "error": "minimum balance requirement for opt in is not met",
+      "op": "assert // minimum balance requirement for opt in is not met",
+      "stack_out": [
+        "asset#0"
+      ]
+    },
+    "213": {
+      "op": "itxn_begin"
+    },
+    "214": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "asset#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "216": {
+      "op": "intc_2 // 0",
+      "defined_out": [
+        "0",
+        "asset#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0",
+        "0"
+      ]
+    },
+    "217": {
+      "op": "itxn_field AssetAmount",
+      "stack_out": [
+        "asset#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "219": {
+      "op": "itxn_field AssetReceiver",
+      "stack_out": [
+        "asset#0"
+      ]
+    },
+    "221": {
+      "op": "itxn_field XferAsset",
+      "stack_out": []
+    },
+    "223": {
+      "op": "intc_3 // 4",
+      "defined_out": [
+        "4"
+      ],
+      "stack_out": [
+        "4"
+      ]
+    },
+    "224": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": []
+    },
+    "226": {
+      "op": "intc_2 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "227": {
+      "op": "itxn_field Fee",
+      "stack_out": []
+    },
+    "229": {
+      "op": "itxn_submit"
+    },
+    "230": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "231": {
+      "op": "return",
+      "stack_out": []
+    },
+    "232": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.newListing[routing]",
+      "params": {},
+      "block": "newListing",
+      "stack_in": [],
+      "op": "txn GroupIndex",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "234": {
+      "op": "pushint 2 // 2",
+      "defined_out": [
+        "2",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "2"
+      ]
+    },
+    "236": {
+      "op": "-",
+      "defined_out": [
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0"
+      ]
+    },
+    "237": {
+      "op": "dup",
+      "defined_out": [
+        "xfer#0",
+        "xfer#0 (copy)"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "xfer#0 (copy)"
+      ]
+    },
+    "238": {
+      "op": "gtxns TypeEnum",
+      "defined_out": [
+        "gtxn_type%0#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "gtxn_type%0#0"
+      ]
+    },
+    "240": {
+      "op": "intc_3 // axfer",
+      "defined_out": [
+        "axfer",
+        "gtxn_type%0#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "gtxn_type%0#0",
+        "axfer"
+      ]
+    },
+    "241": {
+      "op": "==",
+      "defined_out": [
+        "gtxn_type_matches%0#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "gtxn_type_matches%0#0"
+      ]
+    },
+    "242": {
+      "error": "transaction type is axfer",
+      "op": "assert // transaction type is axfer",
+      "stack_out": [
+        "xfer#0"
+      ]
+    },
+    "243": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0"
+      ]
+    },
+    "246": {
+      "op": "dup",
+      "defined_out": [
+        "unitaryPrice#0",
+        "unitaryPrice#0 (copy)",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "unitaryPrice#0 (copy)"
+      ]
+    },
+    "247": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "len%0#0"
+      ]
+    },
+    "248": {
+      "op": "intc_1 // 8",
+      "defined_out": [
+        "8",
+        "len%0#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "249": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "eq%0#0"
+      ]
+    },
+    "250": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0"
+      ]
+    },
+    "251": {
+      "op": "txn GroupIndex",
+      "defined_out": [
+        "tmp%2#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "tmp%2#0"
+      ]
+    },
+    "253": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "tmp%2#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "tmp%2#0",
+        "1"
+      ]
+    },
+    "254": {
+      "op": "-",
+      "defined_out": [
+        "mbrPay#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0"
+      ]
+    },
+    "255": {
+      "op": "dup",
+      "defined_out": [
+        "mbrPay#0",
+        "mbrPay#0 (copy)",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "mbrPay#0 (copy)"
+      ]
+    },
+    "256": {
+      "op": "gtxns TypeEnum",
+      "defined_out": [
+        "gtxn_type%1#0",
+        "mbrPay#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "gtxn_type%1#0"
+      ]
+    },
+    "258": {
+      "op": "intc_0 // pay",
+      "defined_out": [
+        "gtxn_type%1#0",
+        "mbrPay#0",
+        "pay",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "gtxn_type%1#0",
+        "pay"
+      ]
+    },
+    "259": {
+      "op": "==",
+      "defined_out": [
+        "gtxn_type_matches%1#0",
+        "mbrPay#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "gtxn_type_matches%1#0"
+      ]
+    },
+    "260": {
+      "error": "transaction type is pay",
+      "op": "assert // transaction type is pay",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0"
+      ]
+    },
+    "261": {
+      "op": "dig 2",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "xfer#0 (copy)"
+      ]
+    },
+    "263": {
+      "op": "gtxns XferAsset",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0"
+      ]
+    },
+    "265": {
+      "op": "dup",
+      "defined_out": [
+        "mbrPay#0",
+        "tmp%0#0",
+        "tmp%0#0 (copy)",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "266": {
+      "op": "itob",
+      "defined_out": [
+        "key#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "key#0"
+      ]
+    },
+    "267": {
+      "op": "bytec_0 // \"listings\"",
+      "defined_out": [
+        "\"listings\"",
+        "key#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "key#0",
+        "\"listings\""
+      ]
+    },
+    "268": {
+      "op": "swap",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "\"listings\"",
+        "key#0"
+      ]
+    },
+    "269": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "270": {
+      "op": "dup",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)",
+        "mbrPay#0",
+        "tmp%0#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ]
+    },
+    "271": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "272": {
+      "op": "bury 1",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "274": {
+      "op": "!",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "tmp%3#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "tmp%3#0"
+      ]
+    },
+    "275": {
+      "error": "Listing for asset already exists",
+      "op": "assert // Listing for asset already exists",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "276": {
+      "op": "dig 2",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "mbrPay#0 (copy)"
+      ]
+    },
+    "278": {
+      "op": "gtxns Amount",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "tmp%4#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "tmp%4#0"
+      ]
+    },
+    "280": {
+      "op": "intc 4 // 21700",
+      "defined_out": [
+        "21700",
+        "box_prefixed_key%0#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "tmp%4#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "tmp%4#0",
+        "21700"
+      ]
+    },
+    "282": {
+      "op": ">=",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "tmp%6#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "tmp%6#0"
+      ]
+    },
+    "283": {
+      "error": "Insufficient funds to create listing",
+      "op": "assert // Insufficient funds to create listing",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "284": {
+      "op": "global CurrentApplicationID",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "tmp%7#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "tmp%7#0"
+      ]
+    },
+    "286": {
+      "op": "app_params_get AppAddress",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "check%0#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "unitaryPrice#0",
+        "value%0#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "value%0#0",
+        "check%0#0"
+      ]
+    },
+    "288": {
+      "error": "application exists",
+      "op": "assert // application exists",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "mbrPay#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "value%0#0"
+      ]
+    },
+    "289": {
+      "op": "uncover 3",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "value%0#0",
+        "mbrPay#0"
+      ]
+    },
+    "291": {
+      "op": "gtxns Receiver",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "tmp%0#0",
+        "tmp%8#0",
+        "unitaryPrice#0",
+        "value%0#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "value%0#0",
+        "tmp%8#0"
+      ]
+    },
+    "293": {
+      "op": "==",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "tmp%0#0",
+        "tmp%9#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0",
+        "tmp%9#0"
+      ]
+    },
+    "294": {
+      "error": "Receiver for payment is not the application",
+      "op": "assert // Receiver for payment is not the application",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "tmp%0#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "295": {
+      "op": "swap",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "296": {
+      "op": "asset_params_get AssetTotal",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "check%1#0",
+        "unitaryPrice#0",
+        "value%1#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "value%1#0",
+        "check%1#0"
+      ]
+    },
+    "298": {
+      "error": "asset exists",
+      "op": "assert // asset exists",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "value%1#0"
+      ]
+    },
+    "299": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "value%1#0",
+        "1"
+      ]
+    },
+    "300": {
+      "op": "==",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "tmp%11#0",
+        "unitaryPrice#0",
+        "xfer#0"
+      ],
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "tmp%11#0"
+      ]
+    },
+    "301": {
+      "error": "Asset must be unique",
+      "op": "assert // Asset must be unique",
+      "stack_out": [
+        "xfer#0",
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "302": {
+      "op": "uncover 2",
+      "stack_out": [
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "xfer#0"
+      ]
+    },
+    "304": {
+      "op": "gtxns AssetAmount",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "tmp%12#0",
+        "unitaryPrice#0"
+      ],
+      "stack_out": [
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "tmp%12#0"
+      ]
+    },
+    "306": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "tmp%12#0",
+        "1"
+      ]
+    },
+    "307": {
+      "op": "==",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "tmp%13#0",
+        "unitaryPrice#0"
+      ],
+      "stack_out": [
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "tmp%13#0"
+      ]
+    },
+    "308": {
+      "error": "One asset must be transferred",
+      "op": "assert // One asset must be transferred",
+      "stack_out": [
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "309": {
+      "op": "dig 1",
+      "stack_out": [
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "unitaryPrice#0 (copy)"
+      ]
+    },
+    "311": {
+      "op": "btoi",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "tmp%14#0",
+        "unitaryPrice#0"
+      ],
+      "stack_out": [
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "tmp%14#0"
+      ]
+    },
+    "312": {
+      "error": "price of ticket cannot be 0",
+      "op": "assert // price of ticket cannot be 0",
+      "stack_out": [
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "313": {
+      "op": "txn Sender",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "reinterpret_Encoded(uint8[32])%0#0",
+        "unitaryPrice#0"
+      ],
+      "stack_out": [
+        "unitaryPrice#0",
+        "box_prefixed_key%0#0",
+        "reinterpret_Encoded(uint8[32])%0#0"
+      ]
+    },
+    "315": {
+      "op": "uncover 2",
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "reinterpret_Encoded(uint8[32])%0#0",
+        "unitaryPrice#0"
+      ]
+    },
+    "317": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%2#0",
+        "box_prefixed_key%0#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "aggregate%head%2#0"
+      ]
+    },
+    "318": {
+      "op": "box_put",
+      "stack_out": []
+    },
+    "319": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "320": {
+      "op": "return",
+      "stack_out": []
+    },
+    "321": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.changePrice[routing]",
+      "params": {},
+      "block": "changePrice",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "324": {
+      "op": "dup",
+      "defined_out": [
+        "key#0",
+        "key#0 (copy)"
+      ],
+      "stack_out": [
+        "key#0",
+        "key#0 (copy)"
+      ]
+    },
+    "325": {
+      "op": "len",
+      "defined_out": [
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0"
+      ]
+    },
+    "326": {
+      "op": "intc_1 // 8",
+      "defined_out": [
+        "8",
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "327": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "eq%0#0"
+      ]
+    },
+    "328": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "329": {
+      "op": "txna ApplicationArgs 2",
+      "defined_out": [
+        "key#0",
+        "newPrice#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "newPrice#0"
+      ]
+    },
+    "332": {
+      "op": "dup",
+      "defined_out": [
+        "key#0",
+        "newPrice#0",
+        "newPrice#0 (copy)"
+      ],
+      "stack_out": [
+        "key#0",
+        "newPrice#0",
+        "newPrice#0 (copy)"
+      ]
+    },
+    "333": {
+      "op": "len",
+      "defined_out": [
+        "key#0",
+        "len%1#0",
+        "newPrice#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "newPrice#0",
+        "len%1#0"
+      ]
+    },
+    "334": {
+      "op": "intc_1 // 8",
+      "stack_out": [
+        "key#0",
+        "newPrice#0",
+        "len%1#0",
+        "8"
+      ]
+    },
+    "335": {
+      "op": "==",
+      "defined_out": [
+        "eq%1#0",
+        "key#0",
+        "newPrice#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "newPrice#0",
+        "eq%1#0"
+      ]
+    },
+    "336": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "key#0",
+        "newPrice#0"
+      ]
+    },
+    "337": {
+      "op": "dup",
+      "stack_out": [
+        "key#0",
+        "newPrice#0",
+        "newPrice#0 (copy)"
+      ]
+    },
+    "338": {
+      "op": "btoi",
+      "defined_out": [
+        "key#0",
+        "newPrice#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "key#0",
+        "newPrice#0",
+        "tmp%0#1"
+      ]
+    },
+    "339": {
+      "error": "Price must be positive",
+      "op": "assert // Price must be positive",
+      "stack_out": [
+        "key#0",
+        "newPrice#0"
+      ]
+    },
+    "340": {
+      "op": "bytec_0 // \"listings\"",
+      "defined_out": [
+        "\"listings\"",
+        "key#0",
+        "newPrice#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "newPrice#0",
+        "\"listings\""
+      ]
+    },
+    "341": {
+      "op": "uncover 2",
+      "stack_out": [
+        "newPrice#0",
+        "\"listings\"",
+        "key#0"
+      ]
+    },
+    "343": {
+      "op": "concat",
+      "defined_out": [
+        "listing#0",
+        "newPrice#0"
+      ],
+      "stack_out": [
+        "newPrice#0",
+        "listing#0"
+      ]
+    },
+    "344": {
+      "op": "dup",
+      "defined_out": [
+        "listing#0",
+        "listing#0 (copy)",
+        "newPrice#0"
+      ],
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "listing#0 (copy)"
+      ]
+    },
+    "345": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "listing#0",
+        "maybe_exists%0#0",
+        "newPrice#0"
+      ],
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "346": {
+      "op": "bury 1",
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "348": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "listing#0",
+        "maybe_exists%0#0",
+        "newPrice#0"
+      ],
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "maybe_exists%0#0",
+        "1"
+      ]
+    },
+    "349": {
+      "op": "==",
+      "defined_out": [
+        "listing#0",
+        "newPrice#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "tmp%4#0"
+      ]
+    },
+    "350": {
+      "error": "Listing for given asset does not exist",
+      "op": "assert // Listing for given asset does not exist",
+      "stack_out": [
+        "newPrice#0",
+        "listing#0"
+      ]
+    },
+    "351": {
+      "op": "dup",
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "listing#0 (copy)"
+      ]
+    },
+    "352": {
+      "op": "box_get",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0",
+        "listing#0",
+        "newPrice#0"
+      ],
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ]
+    },
+    "353": {
+      "error": "Box must have value",
+      "op": "assert // Box must have value",
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "354": {
+      "op": "extract 0 32",
+      "defined_out": [
+        "aggregate%extract%0#0",
+        "listing#0",
+        "newPrice#0"
+      ],
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "aggregate%extract%0#0"
+      ]
+    },
+    "357": {
+      "op": "txn Sender",
+      "defined_out": [
+        "aggregate%extract%0#0",
+        "listing#0",
+        "newPrice#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "aggregate%extract%0#0",
+        "tmp%6#0"
+      ]
+    },
+    "359": {
+      "op": "==",
+      "defined_out": [
+        "listing#0",
+        "newPrice#0",
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "tmp%7#0"
+      ]
+    },
+    "360": {
+      "error": "Only the owner of this listing can change its price",
+      "op": "assert // Only the owner of this listing can change its price",
+      "stack_out": [
+        "newPrice#0",
+        "listing#0"
+      ]
+    },
+    "361": {
+      "op": "txn Sender",
+      "defined_out": [
+        "listing#0",
+        "newPrice#0",
+        "reinterpret_Encoded(uint8[32])%0#0"
+      ],
+      "stack_out": [
+        "newPrice#0",
+        "listing#0",
+        "reinterpret_Encoded(uint8[32])%0#0"
+      ]
+    },
+    "363": {
+      "op": "uncover 2",
+      "stack_out": [
+        "listing#0",
+        "reinterpret_Encoded(uint8[32])%0#0",
+        "newPrice#0"
+      ]
+    },
+    "365": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%2#0",
+        "listing#0"
+      ],
+      "stack_out": [
+        "listing#0",
+        "aggregate%head%2#0"
+      ]
+    },
+    "366": {
+      "op": "box_put",
+      "stack_out": []
+    },
+    "367": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "368": {
+      "op": "return",
+      "stack_out": []
+    },
+    "369": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.buy[routing]",
+      "params": {},
+      "block": "buy",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "372": {
+      "op": "dup",
+      "defined_out": [
+        "key#0",
+        "key#0 (copy)"
+      ],
+      "stack_out": [
+        "key#0",
+        "key#0 (copy)"
+      ]
+    },
+    "373": {
+      "op": "len",
+      "defined_out": [
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0"
+      ]
+    },
+    "374": {
+      "op": "intc_1 // 8",
+      "defined_out": [
+        "8",
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "375": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "eq%0#0"
+      ]
+    },
+    "376": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "377": {
+      "op": "dup",
+      "stack_out": [
+        "key#0",
+        "key#0 (copy)"
+      ]
+    },
+    "378": {
+      "op": "btoi",
+      "defined_out": [
+        "asset#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0"
+      ]
+    },
+    "379": {
+      "op": "txn GroupIndex",
+      "defined_out": [
+        "asset#0",
+        "key#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0",
+        "tmp%2#0"
+      ]
+    },
+    "381": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "asset#0",
+        "key#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0",
+        "tmp%2#0",
+        "1"
+      ]
+    },
+    "382": {
+      "op": "-",
+      "defined_out": [
+        "asset#0",
+        "buyPay#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0",
+        "buyPay#0"
+      ]
+    },
+    "383": {
+      "op": "dup",
+      "defined_out": [
+        "asset#0",
+        "buyPay#0",
+        "buyPay#0 (copy)",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0",
+        "buyPay#0",
+        "buyPay#0 (copy)"
+      ]
+    },
+    "384": {
+      "op": "gtxns TypeEnum",
+      "defined_out": [
+        "asset#0",
+        "buyPay#0",
+        "gtxn_type%0#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0",
+        "buyPay#0",
+        "gtxn_type%0#0"
+      ]
+    },
+    "386": {
+      "op": "intc_0 // pay",
+      "defined_out": [
+        "asset#0",
+        "buyPay#0",
+        "gtxn_type%0#0",
+        "key#0",
+        "pay"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0",
+        "buyPay#0",
+        "gtxn_type%0#0",
+        "pay"
+      ]
+    },
+    "387": {
+      "op": "==",
+      "defined_out": [
+        "asset#0",
+        "buyPay#0",
+        "gtxn_type_matches%0#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0",
+        "buyPay#0",
+        "gtxn_type_matches%0#0"
+      ]
+    },
+    "388": {
+      "error": "transaction type is pay",
+      "op": "assert // transaction type is pay",
+      "stack_out": [
+        "key#0",
+        "asset#0",
+        "buyPay#0"
+      ]
+    },
+    "389": {
+      "op": "bytec_0 // \"listings\"",
+      "defined_out": [
+        "\"listings\"",
+        "asset#0",
+        "buyPay#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0",
+        "buyPay#0",
+        "\"listings\""
+      ]
+    },
+    "390": {
+      "op": "uncover 3",
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "\"listings\"",
+        "key#0"
+      ]
+    },
+    "392": {
+      "op": "concat",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "buyPay#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "393": {
+      "op": "dup",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)",
+        "buyPay#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ]
+    },
+    "394": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "buyPay#0",
+        "maybe_exists%0#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "395": {
+      "op": "bury 1",
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "397": {
+      "error": "Listing for given asset does not exist",
+      "op": "assert // Listing for given asset does not exist",
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "398": {
+      "op": "dup",
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ]
+    },
+    "399": {
+      "op": "box_get",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0",
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "buyPay#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ]
+    },
+    "400": {
+      "op": "pop",
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "401": {
+      "op": "dup",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%0#0 (copy)",
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "buyPay#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%0#0 (copy)"
+      ]
+    },
+    "402": {
+      "op": "extract 0 32",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "buyPay#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "aggregate%box_get%0#0",
+        "owner#0"
+      ]
+    },
+    "405": {
+      "op": "dig 3",
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "aggregate%box_get%0#0",
+        "owner#0",
+        "buyPay#0 (copy)"
+      ]
+    },
+    "407": {
+      "op": "gtxns Amount",
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "aggregate%box_get%0#0",
+        "owner#0",
+        "tmp%2#0"
+      ]
+    },
+    "409": {
+      "op": "uncover 2",
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%2#0",
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "411": {
+      "op": "pushint 32 // 32",
+      "defined_out": [
+        "32",
+        "aggregate%box_get%0#0",
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "buyPay#0",
+        "owner#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%2#0",
+        "aggregate%box_get%0#0",
+        "32"
+      ]
+    },
+    "413": {
+      "op": "extract_uint64",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "buyPay#0",
+        "owner#0",
+        "tmp%2#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%2#0",
+        "tmp%3#0"
+      ]
+    },
+    "414": {
+      "op": ">=",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "buyPay#0",
+        "owner#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%4#0"
+      ]
+    },
+    "415": {
+      "error": "Insufficient payment",
+      "op": "assert // Insufficient payment",
+      "stack_out": [
+        "asset#0",
+        "buyPay#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ]
+    },
+    "416": {
+      "op": "uncover 2",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "buyPay#0"
+      ]
+    },
+    "418": {
+      "op": "gtxns Receiver",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%5#0"
+      ]
+    },
+    "420": {
+      "op": "dig 1",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "owner#0 (copy)",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%5#0",
+        "owner#0 (copy)"
+      ]
+    },
+    "422": {
+      "op": "==",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%7#0"
+      ]
+    },
+    "423": {
+      "error": "Pay receiver must be owner of the listing",
+      "op": "assert // Pay receiver must be owner of the listing",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ]
+    },
+    "424": {
+      "op": "itxn_begin"
+    },
+    "425": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "inner_txn_params%0%%param_AssetSender_idx_0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "inner_txn_params%0%%param_AssetSender_idx_0#0"
+      ]
+    },
+    "427": {
+      "op": "txn Sender",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0",
+        "inner_txn_params%0%%param_AssetSender_idx_0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "inner_txn_params%0%%param_AssetSender_idx_0#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "429": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "inner_txn_params%0%%param_AssetSender_idx_0#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0",
+        "1"
+      ]
+    },
+    "430": {
+      "op": "itxn_field AssetAmount",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "inner_txn_params%0%%param_AssetSender_idx_0#0",
+        "inner_txn_params%0%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "432": {
+      "op": "itxn_field AssetReceiver",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "inner_txn_params%0%%param_AssetSender_idx_0#0"
+      ]
+    },
+    "434": {
+      "op": "itxn_field AssetSender",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ]
+    },
+    "436": {
+      "op": "dig 2",
+      "defined_out": [
+        "asset#0",
+        "asset#0 (copy)",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "asset#0 (copy)"
+      ]
+    },
+    "438": {
+      "op": "itxn_field XferAsset",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ]
+    },
+    "440": {
+      "op": "intc_3 // 4",
+      "defined_out": [
+        "4",
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "4"
+      ]
+    },
+    "441": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ]
+    },
+    "443": {
+      "op": "intc_2 // 0",
+      "defined_out": [
+        "0",
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "0"
+      ]
+    },
+    "444": {
+      "op": "itxn_field Fee",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ]
+    },
+    "446": {
+      "op": "itxn_submit"
+    },
+    "447": {
+      "op": "swap",
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "448": {
+      "op": "box_del",
+      "defined_out": [
+        "asset#0",
+        "owner#0",
+        "{box_del}"
+      ],
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "{box_del}"
+      ]
+    },
+    "449": {
+      "op": "pop",
+      "stack_out": [
+        "asset#0",
+        "owner#0"
+      ]
+    },
+    "450": {
+      "op": "itxn_begin"
+    },
+    "451": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "asset#0",
+        "inner_txn_params%1%%param_AssetReceiver_idx_0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%1%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "453": {
+      "op": "dig 1",
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%1%%param_AssetReceiver_idx_0#0",
+        "owner#0 (copy)"
+      ]
+    },
+    "455": {
+      "op": "itxn_field AssetCloseTo",
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%1%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "457": {
+      "op": "itxn_field AssetReceiver",
+      "stack_out": [
+        "asset#0",
+        "owner#0"
+      ]
+    },
+    "459": {
+      "op": "intc_2 // 0",
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "0"
+      ]
+    },
+    "460": {
+      "op": "itxn_field AssetAmount",
+      "stack_out": [
+        "asset#0",
+        "owner#0"
+      ]
+    },
+    "462": {
+      "op": "swap",
+      "stack_out": [
+        "owner#0",
+        "asset#0"
+      ]
+    },
+    "463": {
+      "op": "itxn_field XferAsset",
+      "stack_out": [
+        "owner#0"
+      ]
+    },
+    "465": {
+      "op": "intc_3 // 4",
+      "stack_out": [
+        "owner#0",
+        "4"
+      ]
+    },
+    "466": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": [
+        "owner#0"
+      ]
+    },
+    "468": {
+      "op": "intc_2 // 0",
+      "stack_out": [
+        "owner#0",
+        "0"
+      ]
+    },
+    "469": {
+      "op": "itxn_field Fee",
+      "stack_out": [
+        "owner#0"
+      ]
+    },
+    "471": {
+      "op": "itxn_submit"
+    },
+    "472": {
+      "op": "itxn_begin"
+    },
+    "473": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "inner_txn_params%2%%param_Sender_idx_0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "owner#0",
+        "inner_txn_params%2%%param_Sender_idx_0#0"
+      ]
+    },
+    "475": {
+      "op": "global AssetOptInMinBalance",
+      "defined_out": [
+        "inner_txn_params%2%%param_Sender_idx_0#0",
+        "owner#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "owner#0",
+        "inner_txn_params%2%%param_Sender_idx_0#0",
+        "tmp%8#0"
+      ]
+    },
+    "477": {
+      "op": "intc 4 // 21700",
+      "defined_out": [
+        "21700",
+        "inner_txn_params%2%%param_Sender_idx_0#0",
+        "owner#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "owner#0",
+        "inner_txn_params%2%%param_Sender_idx_0#0",
+        "tmp%8#0",
+        "21700"
+      ]
+    },
+    "479": {
+      "op": "+",
+      "defined_out": [
+        "inner_txn_params%2%%param_Amount_idx_0#0",
+        "inner_txn_params%2%%param_Sender_idx_0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "owner#0",
+        "inner_txn_params%2%%param_Sender_idx_0#0",
+        "inner_txn_params%2%%param_Amount_idx_0#0"
+      ]
+    },
+    "480": {
+      "op": "itxn_field Amount",
+      "stack_out": [
+        "owner#0",
+        "inner_txn_params%2%%param_Sender_idx_0#0"
+      ]
+    },
+    "482": {
+      "op": "itxn_field Sender"
+    },
+    "484": {
+      "op": "itxn_field Receiver",
+      "stack_out": []
+    },
+    "486": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "487": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": []
+    },
+    "489": {
+      "op": "intc_2 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "490": {
+      "op": "itxn_field Fee",
+      "stack_out": []
+    },
+    "492": {
+      "op": "itxn_submit"
+    },
+    "493": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "494": {
+      "op": "return",
+      "stack_out": []
+    },
+    "495": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.withdrawAsset[routing]",
+      "params": {},
+      "block": "withdrawAsset",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "498": {
+      "op": "dup",
+      "defined_out": [
+        "key#0",
+        "key#0 (copy)"
+      ],
+      "stack_out": [
+        "key#0",
+        "key#0 (copy)"
+      ]
+    },
+    "499": {
+      "op": "len",
+      "defined_out": [
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0"
+      ]
+    },
+    "500": {
+      "op": "intc_1 // 8",
+      "defined_out": [
+        "8",
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "501": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "eq%0#0"
+      ]
+    },
+    "502": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "503": {
+      "op": "dup",
+      "stack_out": [
+        "key#0",
+        "key#0 (copy)"
+      ]
+    },
+    "504": {
+      "op": "btoi",
+      "defined_out": [
+        "asset#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0"
+      ]
+    },
+    "505": {
+      "op": "bytec_0 // \"listings\"",
+      "defined_out": [
+        "\"listings\"",
+        "asset#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "asset#0",
+        "\"listings\""
+      ]
+    },
+    "506": {
+      "op": "uncover 2",
+      "stack_out": [
+        "asset#0",
+        "\"listings\"",
+        "key#0"
+      ]
+    },
+    "508": {
+      "op": "concat",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "509": {
+      "op": "dup",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ]
+    },
+    "510": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "511": {
+      "op": "bury 1",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "513": {
+      "error": "No listing exists for given asset",
+      "op": "assert // No listing exists for given asset",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "514": {
+      "op": "dup",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ]
+    },
+    "515": {
+      "op": "box_get",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0",
+        "asset#0",
+        "box_prefixed_key%0#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ]
+    },
+    "516": {
+      "op": "pop",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "517": {
+      "op": "extract 0 32",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ]
+    },
+    "520": {
+      "op": "txn Sender",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%3#0"
+      ]
+    },
+    "522": {
+      "op": "dig 1",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "owner#0 (copy)",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%3#0",
+        "owner#0 (copy)"
+      ]
+    },
+    "524": {
+      "op": "==",
+      "defined_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0",
+        "tmp%4#0"
+      ]
+    },
+    "525": {
+      "error": "Only owner can withdraw assets",
+      "op": "assert // Only owner can withdraw assets",
+      "stack_out": [
+        "asset#0",
+        "box_prefixed_key%0#0",
+        "owner#0"
+      ]
+    },
+    "526": {
+      "op": "swap",
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "527": {
+      "op": "box_del",
+      "defined_out": [
+        "asset#0",
+        "owner#0",
+        "{box_del}"
+      ],
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "{box_del}"
+      ]
+    },
+    "528": {
+      "op": "pop",
+      "stack_out": [
+        "asset#0",
+        "owner#0"
+      ]
+    },
+    "529": {
+      "op": "itxn_begin"
+    },
+    "530": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "asset#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0"
+      ]
+    },
+    "532": {
+      "op": "intc 4 // 21700",
+      "defined_out": [
+        "21700",
+        "asset#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "21700"
+      ]
+    },
+    "534": {
+      "op": "global AssetOptInMinBalance",
+      "defined_out": [
+        "21700",
+        "asset#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "owner#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "21700",
+        "tmp%6#0"
+      ]
+    },
+    "536": {
+      "op": "+",
+      "defined_out": [
+        "asset#0",
+        "inner_txn_params%0%%param_Amount_idx_0#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "inner_txn_params%0%%param_Amount_idx_0#0"
+      ]
+    },
+    "537": {
+      "op": "itxn_field Amount",
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0"
+      ]
+    },
+    "539": {
+      "op": "dig 1",
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0",
+        "owner#0 (copy)"
+      ]
+    },
+    "541": {
+      "op": "itxn_field Receiver",
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%0%%param_Sender_idx_0#0"
+      ]
+    },
+    "543": {
+      "op": "itxn_field Sender",
+      "stack_out": [
+        "asset#0",
+        "owner#0"
+      ]
+    },
+    "545": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "asset#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "1"
+      ]
+    },
+    "546": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": [
+        "asset#0",
+        "owner#0"
+      ]
+    },
+    "548": {
+      "op": "intc_2 // 0",
+      "defined_out": [
+        "0",
+        "asset#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "0"
+      ]
+    },
+    "549": {
+      "op": "itxn_field Fee",
+      "stack_out": [
+        "asset#0",
+        "owner#0"
+      ]
+    },
+    "551": {
+      "op": "itxn_submit"
+    },
+    "552": {
+      "op": "itxn_begin"
+    },
+    "553": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "asset#0",
+        "inner_txn_params%1%%param_AssetReceiver_idx_0#0",
+        "owner#0"
+      ],
+      "stack_out": [
+        "asset#0",
+        "owner#0",
+        "inner_txn_params%1%%param_AssetReceiver_idx_0#0"
+      ]
+    },
+    "555": {
+      "op": "itxn_field AssetReceiver"
+    },
+    "557": {
+      "op": "itxn_field AssetCloseTo",
+      "stack_out": [
+        "asset#0"
+      ]
+    },
+    "559": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "asset#0",
+        "1"
+      ]
+    },
+    "560": {
+      "op": "itxn_field AssetAmount",
+      "stack_out": [
+        "asset#0"
+      ]
+    },
+    "562": {
+      "op": "itxn_field XferAsset",
+      "stack_out": []
+    },
+    "564": {
+      "op": "intc_3 // 4",
+      "defined_out": [
+        "4"
+      ],
+      "stack_out": [
+        "4"
+      ]
+    },
+    "565": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": []
+    },
+    "567": {
+      "op": "intc_2 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "568": {
+      "op": "itxn_field Fee",
+      "stack_out": []
+    },
+    "570": {
+      "op": "itxn_submit"
+    },
+    "571": {
+      "op": "intc_0 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "572": {
+      "op": "return",
+      "stack_out": []
+    },
+    "573": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.isOptedInTo[routing]",
+      "params": {},
+      "block": "isOptedInTo",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "576": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "577": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0"
+      ]
+    },
+    "578": {
+      "op": "intc_1 // 8",
+      "defined_out": [
+        "8",
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "579": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "eq%0#0"
+      ]
+    },
+    "580": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "581": {
+      "op": "btoi",
+      "defined_out": [
+        "asset#0"
+      ],
+      "stack_out": [
+        "asset#0"
+      ]
+    },
+    "582": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "asset#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "asset#0",
+        "tmp%0#1"
+      ]
+    },
+    "584": {
+      "op": "swap",
+      "stack_out": [
+        "tmp%0#1",
+        "asset#0"
+      ]
+    },
+    "585": {
+      "op": "asset_holding_get AssetBalance",
+      "defined_out": [
+        "tmp%1#1",
+        "tmp%2#1"
+      ],
+      "stack_out": [
+        "tmp%1#1",
+        "tmp%2#1"
+      ]
+    },
+    "587": {
+      "op": "bury 1",
+      "stack_out": [
+        "tmp%2#1"
+      ]
+    },
+    "589": {
+      "op": "bytec_2 // 0x00",
+      "defined_out": [
+        "0x00",
+        "tmp%2#1"
+      ],
+      "stack_out": [
+        "tmp%2#1",
+        "0x00"
+      ]
+    },
+    "590": {
+      "op": "intc_2 // 0",
+      "defined_out": [
+        "0",
+        "0x00",
+        "tmp%2#1"
+      ],
+      "stack_out": [
+        "tmp%2#1",
+        "0x00",
+        "0"
+      ]
+    },
+    "591": {
+      "op": "uncover 2",
+      "stack_out": [
+        "0x00",
+        "0",
+        "tmp%2#1"
+      ]
+    },
+    "593": {
+      "op": "setbit",
+      "defined_out": [
+        "aggregate%encoded_bool%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_bool%0#0"
+      ]
+    },
+    "594": {
+      "op": "bytec_1 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%encoded_bool%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_bool%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "595": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%encoded_bool%0#0"
+      ]
+    },
+    "596": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "597": {
+      "op": "log",
+      "stack_out": []
+    },
+    "598": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "599": {
+      "op": "return",
+      "stack_out": []
+    },
+    "600": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.price[routing]",
+      "params": {},
+      "block": "price",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "603": {
+      "op": "dup",
+      "defined_out": [
+        "key#0",
+        "key#0 (copy)"
+      ],
+      "stack_out": [
+        "key#0",
+        "key#0 (copy)"
+      ]
+    },
+    "604": {
+      "op": "len",
+      "defined_out": [
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0"
+      ]
+    },
+    "605": {
+      "op": "intc_1 // 8",
+      "defined_out": [
+        "8",
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "606": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "eq%0#0"
+      ]
+    },
+    "607": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "608": {
+      "op": "bytec_0 // \"listings\"",
+      "defined_out": [
+        "\"listings\"",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "\"listings\""
+      ]
+    },
+    "609": {
+      "op": "swap",
+      "stack_out": [
+        "\"listings\"",
+        "key#0"
+      ]
+    },
+    "610": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "611": {
+      "op": "dup",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ]
+    },
+    "612": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "613": {
+      "op": "bury 1",
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "615": {
+      "error": "no listing for given asset",
+      "op": "assert // no listing for given asset",
+      "stack_out": [
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "616": {
+      "op": "box_get",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ],
+      "stack_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ]
+    },
+    "617": {
+      "op": "pop",
+      "stack_out": [
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "618": {
+      "op": "extract 32 8",
+      "defined_out": [
+        "aggregate%extract%0#0"
+      ],
+      "stack_out": [
+        "aggregate%extract%0#0"
+      ]
+    },
+    "621": {
+      "op": "bytec_1 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%extract%0#0"
+      ],
+      "stack_out": [
+        "aggregate%extract%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "622": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%extract%0#0"
+      ]
+    },
+    "623": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "624": {
+      "op": "log",
+      "stack_out": []
+    },
+    "625": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "626": {
+      "op": "return",
+      "stack_out": []
+    },
+    "627": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.owner[routing]",
+      "params": {},
+      "block": "owner",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "630": {
+      "op": "dup",
+      "defined_out": [
+        "key#0",
+        "key#0 (copy)"
+      ],
+      "stack_out": [
+        "key#0",
+        "key#0 (copy)"
+      ]
+    },
+    "631": {
+      "op": "len",
+      "defined_out": [
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0"
+      ]
+    },
+    "632": {
+      "op": "intc_1 // 8",
+      "defined_out": [
+        "8",
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "633": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "eq%0#0"
+      ]
+    },
+    "634": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "635": {
+      "op": "bytec_0 // \"listings\"",
+      "defined_out": [
+        "\"listings\"",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "\"listings\""
+      ]
+    },
+    "636": {
+      "op": "swap",
+      "stack_out": [
+        "\"listings\"",
+        "key#0"
+      ]
+    },
+    "637": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "638": {
+      "op": "dup",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "box_prefixed_key%0#0 (copy)"
+      ]
+    },
+    "639": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "640": {
+      "op": "bury 1",
+      "stack_out": [
+        "box_prefixed_key%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "642": {
+      "error": "no listing for given asset",
+      "op": "assert // no listing for given asset",
+      "stack_out": [
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "643": {
+      "op": "box_get",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ],
+      "stack_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ]
+    },
+    "644": {
+      "op": "pop",
+      "stack_out": [
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "645": {
+      "op": "extract 0 32",
+      "defined_out": [
+        "aggregate%extract%0#0"
+      ],
+      "stack_out": [
+        "aggregate%extract%0#0"
+      ]
+    },
+    "648": {
+      "op": "bytec_1 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%extract%0#0"
+      ],
+      "stack_out": [
+        "aggregate%extract%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "649": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%extract%0#0"
+      ]
+    },
+    "650": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "651": {
+      "op": "log",
+      "stack_out": []
+    },
+    "652": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "653": {
+      "op": "return",
+      "stack_out": []
+    },
+    "654": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.boxExists[routing]",
+      "params": {},
+      "block": "boxExists",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "657": {
+      "op": "dup",
+      "defined_out": [
+        "key#0",
+        "key#0 (copy)"
+      ],
+      "stack_out": [
+        "key#0",
+        "key#0 (copy)"
+      ]
+    },
+    "658": {
+      "op": "len",
+      "defined_out": [
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0"
+      ]
+    },
+    "659": {
+      "op": "intc_1 // 8",
+      "defined_out": [
+        "8",
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "660": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "eq%0#0"
+      ]
+    },
+    "661": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "662": {
+      "op": "bytec_0 // \"listings\"",
+      "defined_out": [
+        "\"listings\"",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "\"listings\""
+      ]
+    },
+    "663": {
+      "op": "swap",
+      "stack_out": [
+        "\"listings\"",
+        "key#0"
+      ]
+    },
+    "664": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "665": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "maybe_exists%0#0"
+      ],
+      "stack_out": [
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "666": {
+      "op": "bury 1",
+      "stack_out": [
+        "maybe_exists%0#0"
+      ]
+    },
+    "668": {
+      "op": "bytec_2 // 0x00",
+      "defined_out": [
+        "0x00",
+        "maybe_exists%0#0"
+      ],
+      "stack_out": [
+        "maybe_exists%0#0",
+        "0x00"
+      ]
+    },
+    "669": {
+      "op": "intc_2 // 0",
+      "defined_out": [
+        "0",
+        "0x00",
+        "maybe_exists%0#0"
+      ],
+      "stack_out": [
+        "maybe_exists%0#0",
+        "0x00",
+        "0"
+      ]
+    },
+    "670": {
+      "op": "uncover 2",
+      "stack_out": [
+        "0x00",
+        "0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "672": {
+      "op": "setbit",
+      "defined_out": [
+        "aggregate%encoded_bool%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_bool%0#0"
+      ]
+    },
+    "673": {
+      "op": "bytec_1 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%encoded_bool%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_bool%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "674": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%encoded_bool%0#0"
+      ]
+    },
+    "675": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "676": {
+      "op": "log",
+      "stack_out": []
+    },
+    "677": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "678": {
+      "op": "return",
+      "stack_out": []
+    },
+    "679": {
+      "subroutine": "smart_contracts/ticketing_platform/contract.algo.ts::TicketingPlatform.listing[routing]",
+      "params": {},
+      "block": "listing",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "682": {
+      "op": "dup",
+      "defined_out": [
+        "key#0",
+        "key#0 (copy)"
+      ],
+      "stack_out": [
+        "key#0",
+        "key#0 (copy)"
+      ]
+    },
+    "683": {
+      "op": "len",
+      "defined_out": [
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0"
+      ]
+    },
+    "684": {
+      "op": "intc_1 // 8",
+      "defined_out": [
+        "8",
+        "key#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "685": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "eq%0#0"
+      ]
+    },
+    "686": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "key#0"
+      ]
+    },
+    "687": {
+      "op": "bytec_0 // \"listings\"",
+      "defined_out": [
+        "\"listings\"",
+        "key#0"
+      ],
+      "stack_out": [
+        "key#0",
+        "\"listings\""
+      ]
+    },
+    "688": {
+      "op": "swap",
+      "stack_out": [
+        "\"listings\"",
+        "key#0"
+      ]
+    },
+    "689": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "690": {
+      "op": "box_get",
+      "defined_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ],
+      "stack_out": [
+        "aggregate%box_get%0#0",
+        "aggregate%box_get%1#0"
+      ]
+    },
+    "691": {
+      "error": "Box must have value",
+      "op": "assert // Box must have value",
+      "stack_out": [
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "692": {
+      "op": "bytec_1 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%box_get%0#0"
+      ],
+      "stack_out": [
+        "aggregate%box_get%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "693": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%box_get%0#0"
+      ]
+    },
+    "694": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "695": {
+      "op": "log",
+      "stack_out": []
+    },
+    "696": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "697": {
+      "op": "return",
+      "stack_out": []
+    }
+  }
+}

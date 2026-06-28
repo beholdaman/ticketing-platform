@@ -17,10 +17,11 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
+    "types": ["node"],
     "lib": [
       "ESNext"
     ],
   },
-  "include": ["smart_contracts/**/*.ts"],
+  "include": ["smart_contracts/**/*.ts", "cli/**/*.ts"],
   "exclude": ["node_modules", "dist", "coverage"]
 }

@@ -1,0 +1,18 @@
+{
+  "name": "Muse - 10/06/26 - San Siro Stadium",
+  "description": "Ticket for the Muse european tour",
+  "image": "ipfs://bafybeic66rzha3xuh5g4vpxoap6oee5w5c3sln5nmy2d4b5p3h4n3732uy",
+  "image_mimetype": "image/png",
+  "properties": {
+        "date": "10/06/26",
+        "time": "20:00",
+        "venue": "San Siro Stadium",
+        "city": "Milan",
+        "country": "Italy",
+        "validated": false
+  },
+  "localization": {
+    "uri": "ipfs://Qm...",
+    "default": "en"
+  }
+}
